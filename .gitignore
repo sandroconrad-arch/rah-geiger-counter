@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+buildenv/
+build_venv/
+
+# Build-Artefakte
+build/
+dist/
+build_tmp/
+*.spec
+
+# Laufzeitdaten
+geiger_log.csv
+geiger_error.log
